@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="CSSAlbumRanking.css" rel="stylesheet" type="text/css">
+    <link href="CSSpersonalRanking.css" rel="stylesheet" type="text/css">
+    <title>Your Top Albums</title>
+</head>
+<body> 
+    <div id="personalRankPage">
+        <h1>Your Album Ranking</h1>
+        <div id="inputBox">
+            <form id="inputForm"  name="myForm">
+                <div class="upload-box">
+                    <input type="file" id="imageUpload" accept="image/*">
+                    <label for="imageUpload">Upload Album Cover</label>
+                    <img id="previewImage">
+                </div>
+                <label for="albumName">Album</label>
+                <input type="text" id="albumName" name="albumName" placeholder="Your album name..">
+
+                <label for="artistName">Artist</label>
+                <input type="text" id="artistName" name="artistName" placeholder="Your artist name..">
+                
+                <label for="rating">Rating</label>
+                <div id="ratingContainer">
+                    <input type="range" id="rating" name="rating" min="0" max="10" step="0.5" value="5">
+                    <span id="ratingValue">5.0</span>
+                </div>
+
+                <input type="submit" value="Submit">
+            </form>
+        
+        </div>
+    </div>
+    <script src="JScriptPersonalRanking.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    color: white;
+    background-color: #1b2d48;
+}
+
+#MoreInfo {
+    background-color: #2c456b;
+    border: #2c456b solid;
+    border-radius: 1rem;
+    border-width: 0.25rem;
+    margin-top: 50px;
+    margin-right: 50px;
+    overflow: hidden;
+    position: relative;
+    padding: 1rem;
+}
+
+#CssCover {
+    float: left;
+    width: 500px;
+    height: 500px;
+    margin: 50px;
+    margin-top: 0px;
+}
+
+#Rating {
+    font-size: 1.5rem;
+    position: absolute;
+    top: 5px;
+    right: 3.5rem;
+}
+
+
+#MoreInfoPage {
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0;
+}
+
+.TitleBar {
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #ACD5F3;
+    font-weight: bold;
+    font-size: 24px;
+
+}
+
+#favSongs,#worstSong {
+    color: #E0DDD5;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+#thoughts {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #E0DDD5;
+}
